@@ -1,3 +1,7 @@
+/* Prompt:
+ * Design a function that finds the first matching character at the beginning and end of a string equidistant from each end.
+ */
+
 class Solution {
     public int firstMatchingIndex(String s) {
         int n = s.length();
